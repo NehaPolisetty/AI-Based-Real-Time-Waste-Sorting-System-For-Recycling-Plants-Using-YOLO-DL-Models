@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Human Activity Recognition</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Poppins", sans-serif;
+            background: url('{{ url_for('static', filename='theory.gif') }}') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+        }
+
+        .overlay {
+            width: 100%;
+            height: 100%;
+            backdrop-filter: blur(4px);
+            background: rgba(0,0,0,0.40);
+            position: fixed;
+            top: 0;
+            left: 0;
+        }
+
+        .content {
+            position: relative;
+            z-index: 2;
+            padding: 50px;
+        }
+
+        h2 {
+            font-size: 40px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-align: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        p, ul {
+            font-size: 20px;
+            line-height: 1.7;
+            background: rgba(0,0,0,0.45);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+            animation: fadeIn 1.8s ease-in-out;
+        }
+
+        ul li {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 40px;
+            padding: 14px 40px;
+            font-size: 20px;
+            font-weight: 600;
+            border-radius: 14px;
+            border: none;
+            cursor: pointer;
+            color: #fff;
+            transition: 0.3s;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        .btn-home {
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+        }
+
+        .btn:hover {
+            transform: scale(1.08);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+        }
+
+        @keyframes fadeIn {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="overlay"></div>
+
+    <div class="content">
+
+        <h2>🤖 Human Activity Recognition (HAR) 📊</h2>
+
+        <p>
+            Human Activity Recognition (HAR) is a field of artificial intelligence that focuses on 
+            automatically identifying human behaviors and movements using sensors, cameras, or 
+            deep learning algorithms.  
+            It is used in fitness tracking 🏃‍♂️, healthcare monitoring ❤️, surveillance systems 🎥, 
+            sports analytics 🏅, gesture-based control ✋, and smart homes 🏠.  
+            <br><br>
+            HAR systems help machines understand <b>what a person is doing</b>, such as:
+            walking 🚶‍♂️, sitting 🪑, standing 🧍‍♀️, running 🏃‍♀️, waving hands 👋, exercising 🏋️‍♂️, 
+            or performing yoga 🧘‍♂️.
+        </p>
+
+        <br>
+
+        <p>
+            This project uses a combination of modern computer vision and machine learning techniques:
+            <ul>
+                <li>🦾 <b>Pose Estimation</b> – Extracts 33 body keypoints to understand posture.</li>
+                <li>🧠 <b>CNN-Based Classification</b> – Deep learning model classifies the activity.</li>
+                <li>🎥 <b>Real-Time Webcam Processing</b> – Live video detection with smooth prediction.</li>
+                <li>🔁 <b>Smoothing over Last 10 Frames</b> – Ensures stable and accurate output.</li>
+                <li>📈 <b>Action Probability Tracking</b> – Generates confidence scores for each activity.</li>
+            </ul>
+        </p>
+
+        <br>
+
+        <p>
+            The combination of pose estimation and deep learning makes the system extremely 
+            effective for activity recognition. By analyzing body landmarks and movement patterns, 
+            the model can identify user actions with high accuracy and ensure real-time performance.  
+            Such systems are crucial in healthcare for elderly monitoring 👵, fall detection ⚠️, 
+            rehabilitation tracking ♿, and fitness apps that guide workouts 💪.
+        </p>
+
+        <center>
+            <a href="/" class="btn btn-home">🏠 Return to Home</a>
+        </center>
+
+    </div>
+
+</body>
+</html>
